@@ -30,7 +30,7 @@ Note: This may take several minutes to complete.
 
 **Step 2: Open your first milestone.**
 
-1. Open the file ending in `*_01_quarto_functions.qmd`
+1. Open the file ending in `*_01_functions.qmd`
 
 2. Follow the instructions in this file to complete the exercises
 
@@ -40,6 +40,6 @@ Once you have set up your project, you will have access to all of the milestone 
 
 Milestone files are numbered sequentially according to the week of the course. For example:
 
-Week 1 = `*_01_quarto_functions.qmd`  
-Week 2 = `*_02_quarto_conditionals.qmd`
+Week 1 = `*_01_functions.qmd`  
+Week 2 = `*_02_conditionals.qmd`
 etc.
