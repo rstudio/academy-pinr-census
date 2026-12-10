@@ -1,0 +1,15 @@
+---
+title: "Tourism report"
+format:
+  html:
+    embed-resources: true
+---
+
+```{r}
+#| label: setup
+#| include: false
+knitr::opts_chunk$set(echo = FALSE)
+
+library(tidyverse)
+library(glue)
+```
